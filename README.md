@@ -18,30 +18,28 @@ codex plugin marketplace add ddesotto/skills
 codex plugin add desotto@ddesotto
 ```
 
-To enable it for one repository, run `/desotto:wire-repo` there. It edits `.claude/settings.json` and shows which local skills the plugin can replace.
+This covers all your repositories. To share the plugin through one repository, or to trim its local skills, run `/desotto:setup-repo` there. It edits `.claude/settings.json` and shows which local skills the plugin can replace.
 
 ## Skills
 
-Start a task with `/desotto:desotto-mode`. It picks the others as the work needs them.
+Start a task with `/desotto:start`. It picks the others as the work needs them.
 
 **You type these**
 
 | Skill | What it does |
 | --- | --- |
-| [desotto-mode](skills/desotto-mode/SKILL.md) | Routes a task to the right skills and sets the standing rules. |
-| [wire-repo](skills/wire-repo/SKILL.md) | Connects a repository and finds local skills to trim. |
+| [start](skills/start/SKILL.md) | Routes a task to the right skills and sets the standing rules. |
+| [setup-repo](skills/setup-repo/SKILL.md) | Connects a repository and finds local skills to trim. |
 
 **The agent reaches for these**
 
 | Skill | Use it when |
 | --- | --- |
-| [root-cause](skills/root-cause/SKILL.md) | Something is broken, or a fix did not hold. |
-| [behavior-tests](skills/behavior-tests/SKILL.md) | Writing or repairing tests. |
-| [prove-done](skills/prove-done/SKILL.md) | Before calling work finished. |
-| [pull-request](skills/pull-request/SKILL.md) | Committing, opening a PR, answering review. |
-| [record-decision](skills/record-decision/SKILL.md) | A decision changed, or code and docs disagree. |
-| [quiet-ui](skills/quiet-ui/SKILL.md) | Building or reviewing an interface. |
-| [plain-writing](skills/plain-writing/SKILL.md) | Writing docs, skills, PRs or interface copy. |
+| [fix-bug](skills/fix-bug/SKILL.md) | Something is broken, or a fix did not hold. |
+| [add-tests](skills/add-tests/SKILL.md) | Writing or repairing tests. |
+| [open-pr](skills/open-pr/SKILL.md) | Committing, opening a PR, answering review. |
+| [design-ui](skills/design-ui/SKILL.md) | Building or reviewing an interface. |
+| [write-plainly](skills/write-plainly/SKILL.md) | Writing docs, skills, PRs or interface copy. |
 
 A repository's own `AGENTS.md` and skills win over these.
 

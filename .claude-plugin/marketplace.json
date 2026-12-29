@@ -6,7 +6,7 @@
     {
       "name": "desotto",
       "source": "./",
-      "description": "Working rules for coding agents: root causes, behavior tests, proof before done, quiet interfaces and plain writing."
+      "description": "Working rules for coding agents: root causes, behavior tests, reviewable pull requests, quiet interfaces and plain writing."
     }
   ]
 }

@@ -1,11 +1,11 @@
 ---
-name: desotto-mode
+name: start
 description: Work the way ddesotto works. Type it at the start of any task that is not trivial.
 argument-hint: "What do you want done?"
 disable-model-invocation: true
 ---
 
-# desotto mode
+# Start
 
 Read the repository's `AGENTS.md` first. Its rules and its own skills win over anything here.
 
@@ -13,12 +13,11 @@ Open with one line: the goal, and the smallest change that meets it. Then work t
 
 | Task | Path |
 | --- | --- |
-| Something is broken | `root-cause`, then `behavior-tests`, then `prove-done` |
-| New or changed behavior | find the feature that owns it, `behavior-tests`, build, `prove-done` |
-| Anything a user sees | `quiet-ui` before the first line of markup, `prove-done` in the running app |
-| A choice that outlives this change | `record-decision` |
-| Docs, skills, interface copy | `plain-writing` |
-| Ready for review | `prove-done`, then `pull-request` |
+| Something is broken | `fix-bug`, then `add-tests` |
+| New or changed behavior | find the feature that owns it, `add-tests`, build |
+| Anything a user sees | `design-ui` before the first line of markup |
+| Docs, skills, interface copy | `write-plainly` |
+| Ready for review | `open-pr` |
 
 ## Always
 
@@ -27,6 +26,7 @@ Open with one line: the goal, and the smallest change that meets it. Then work t
 - **Keep the stack.** Adding or swapping a library is the owner's call.
 - **Keep the diff on the goal.** Report unrelated problems. Do not fix them here.
 - **Let names explain.** Comment only what code cannot say: a permission, an ordering, a compatibility constraint, a workaround.
+- **Check before you say done.** Run the repository's full check and use the change yourself. Name anything you skipped.
 - **Validate at the boundary.** Parse network input, stored data and model output once, where it enters.
 - **Missing is not zero.** An unrecorded value stays null through storage, logic and display.
 

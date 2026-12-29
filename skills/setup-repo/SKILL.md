@@ -1,11 +1,11 @@
 ---
-name: wire-repo
+name: setup-repo
 description: Connect a repository to this plugin and find the local skills it can replace.
 argument-hint: "Path to the repository (default: current)"
 disable-model-invocation: true
 ---
 
-# Wire a repository
+# Set up a repository
 
 ## 1. Enable the plugin
 
@@ -20,7 +20,9 @@ Merge these keys into `.claude/settings.json`. Keep every existing key, marketpl
 }
 ```
 
-Codex has no per-repository step. If `codex plugin list` does not show `desotto`, give the user the two Codex commands from this plugin's README.
+These keys do not install the plugin. If `claude plugin list` does not show `desotto`, give the user `claude plugin install desotto@ddesotto --scope project`. Each clone needs it once, unless it is installed at user scope.
+
+In Codex, a user install covers every repository. If `codex plugin list --marketplace ddesotto` does not show `desotto` as installed, give the user the two Codex commands from this plugin's README.
 
 ## 2. Compare the local skills
 
@@ -28,11 +30,9 @@ Read every `SKILL.md` in `.claude/skills` and `.agents/skills`. The two folders 
 
 | Usual local name | Plugin skill |
 | --- | --- |
-| `write-test`, `write-tests` | `behavior-tests` |
-| `verify` | `prove-done` |
-| `build-ui`, `ux-flows` | `quiet-ui` |
-| `sync-docs` | `record-decision` |
-| `writing-guidelines` | `plain-writing` |
+| `write-test`, `write-tests` | `add-tests` |
+| `build-ui`, `ux-flows` | `design-ui` |
+| `writing-guidelines` | `write-plainly` |
 
 Sort every line of the local skill into one of three groups:
 
@@ -44,7 +44,7 @@ If only shared lines remain, propose deleting the skill. If local lines remain, 
 
 ## 3. Get approval, then edit
 
-Show the table of proposed changes and wait. After approval, make the edits, add the line below to `AGENTS.md`, and run the repository's check command.
+Show the table of proposed changes and wait. After approval, make the edits, add the line below to `AGENTS.md` (or to `CLAUDE.md`, if that exists and does not import `AGENTS.md`), and run the repository's check command.
 
 > General working rules come from the `desotto` plugin. This file and the repository's own skills win when they disagree.
 
