@@ -1,0 +1,5 @@
+interface:
+  display_name: "desotto mode"
+  short_description: "Work the way ddesotto works"
+policy:
+  allow_implicit_invocation: false

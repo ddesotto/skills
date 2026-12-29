@@ -1,0 +1,10 @@
+{
+  "name": "desotto",
+  "version": "0.1.0",
+  "description": "ddesotto's working rules for coding agents: root causes, behavior tests, proof before done, quiet interfaces and plain writing.",
+  "author": { "name": "ddesotto", "url": "https://github.com/ddesotto" },
+  "homepage": "https://github.com/ddesotto/skills",
+  "repository": "https://github.com/ddesotto/skills",
+  "license": "MIT",
+  "keywords": ["skills", "engineering", "testing", "ui", "writing"]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "ddesotto",
+  "description": "ddesotto's agent skills.",
+  "owner": { "name": "ddesotto", "url": "https://github.com/ddesotto" },
+  "plugins": [
+    {
+      "name": "desotto",
+      "source": "./",
+      "description": "Working rules for coding agents: root causes, behavior tests, proof before done, quiet interfaces and plain writing."
+    }
+  ]
+}

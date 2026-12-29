@@ -1,0 +1,5 @@
+interface:
+  display_name: "Wire repo"
+  short_description: "Connect a repository to this plugin"
+policy:
+  allow_implicit_invocation: false
