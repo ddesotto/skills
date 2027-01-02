@@ -1,0 +1,10 @@
+{
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "node scripts/check.mjs && node --test tests/*.test.mjs"
+  },
+  "devDependencies": {
+    "oxc-parser": "^0.165.1"
+  }
+}

@@ -1,6 +1,6 @@
 {
   "name": "desotto",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "ddesotto's working rules for coding agents: root causes, behavior tests, reviewable pull requests, quiet interfaces and plain writing.",
   "author": { "name": "ddesotto", "url": "https://github.com/ddesotto" },
   "homepage": "https://github.com/ddesotto/skills",

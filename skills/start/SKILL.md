@@ -17,6 +17,8 @@ Open with one line: the goal, and the smallest change that meets it. Then work t
 | New or changed behavior | find the feature that owns it, `add-tests`, build |
 | Anything a user sees | `design-ui` before the first line of markup |
 | Docs, skills, interface copy | `write-plainly` |
+| Several agents or sessions at once | `parallel-work` |
+| Corrected for something twice | finish the task, then `prevent-repeat` |
 | Ready for review | `open-pr` |
 
 ## Always
@@ -25,7 +27,7 @@ Open with one line: the goal, and the smallest change that meets it. Then work t
 - **Trace before you write.** Start at the normal entry point and follow the existing caller. Reuse the control, fixture or helper that already does it.
 - **Keep the stack.** Adding or swapping a library is the owner's call.
 - **Keep the diff on the goal.** Report unrelated problems. Do not fix them here.
-- **Let names explain.** Comment only what code cannot say: a permission, an ordering, a compatibility constraint, a workaround.
+- **Let names explain.** A comment is usually an excuse for unclear code. Write one only for what code cannot say, and start it with `Permission:`, `Ordering:`, `Compatibility:` or `Workaround:`, or cite an issue.
 - **Check before you say done.** Run the repository's full check and use the change yourself. Name anything you skipped.
 - **Validate at the boundary.** Parse network input, stored data and model output once, where it enters.
 - **Missing is not zero.** An unrecorded value stays null through storage, logic and display.

@@ -1,0 +1,5 @@
+interface:
+  display_name: "Set up checks"
+  short_description: "Add the shared hygiene checks and hooks"
+policy:
+  allow_implicit_invocation: false

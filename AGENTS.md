@@ -7,5 +7,5 @@
 - **Calling another skill.** Name it. An agent-invoked skill never depends on a user-only one.
 - **Writing.** Follow `skills/write-plainly/SKILL.md`.
 - **After adding, renaming or removing a skill.** Update the README table and the paths in `skills/start/SKILL.md`.
-- **Before committing.** Run `node scripts/check.mjs` and `claude plugin validate . --strict`.
+- **Before committing.** Run `npm run check` and `claude plugin validate . --strict`.
 - **Releasing.** Raise `version` in `.claude-plugin/plugin.json`. Installed copies update only when it changes, and only when the user updates or has auto-update on.
